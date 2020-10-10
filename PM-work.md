@@ -1,9 +1,9 @@
 Pei Homework
 
-1) Pets inputs: \n
-a) Species - list \n
-b) Species - Breed list \n
-c) Species - Blood groups \n
+1) Pets inputs: <br/>
+a) Species - list <br/>
+b) Species - Breed list <br/>
+c) Species - Blood groups <br/>
 
 2) Owner Overview
 
